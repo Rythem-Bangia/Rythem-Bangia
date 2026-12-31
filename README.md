@@ -12,6 +12,8 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/rythem-bangia/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://rythem-bangia.github.io"><img src="https://img.shields.io/badge/Portfolio-1438C4?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+  <a href="./resume/Rythem_Bangia_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-FF4433?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume (PDF)" /></a>
   <a href="https://forshia.com"><img src="https://img.shields.io/badge/forshia.com-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="forshia.com" /></a>
   <a href="mailto:rythembangia11@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -25,6 +27,20 @@
 - 🛍️ Built and run **[Maison Forshia](https://forshia.com)**, a live fashion store with its own CMS
 - 🎓 B.E. Computer Science, Chitkara University (2026)
 - 📍 Chandigarh, India
+
+### 📄 Resume
+
+| | |
+|---|---|
+| **Now** | SDET-1 · Automation Engineer at **WizCommerce** (Apr 2026 – present): end-to-end, API and integration suites in Python + Playwright, run in CI/CD |
+| **Before** | SDET Intern at **WizCommerce** (Apr 2025 – Mar 2026): test plans, automated scripts, functional, regression and smoke testing |
+| **Built** | [forshia.com](https://forshia.com) (live store with Playwright e2e tests) · HandoverQA · Jarvis · Forshia Studio · Flow Space |
+| **Education** | B.E. Computer Science & Engineering, Chitkara University (2022 – 2026), CGPA 8.64 |
+
+<p>
+  <a href="./resume/Rythem_Bangia_Resume.pdf"><b>📥 Download my resume (PDF)</b></a> &nbsp;·&nbsp;
+  <a href="https://rythem-bangia.github.io"><b>🌐 See my portfolio</b></a>
+</p>
 
 ### 🧰 Tech I use
 
