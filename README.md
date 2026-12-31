@@ -56,8 +56,11 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Rythem-Bangia&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rythem-Bangia&layout=compact&langs_count=6&hide_border=true&theme=tokyonight" alt="Top languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+    <img alt="3D contribution calendar with stats and top languages" src="./profile-3d-contrib/profile-night-rainbow.svg" />
+  </picture>
 </p>
 
 <p align="center">
