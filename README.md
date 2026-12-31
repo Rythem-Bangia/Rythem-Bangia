@@ -1,21 +1,14 @@
-<!-- Banner: animated wave with a slow fade-in -->
+<!-- Header: animated SVG hosted in this repo -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Rythem%20Bangia&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=SDET%20%C2%B7%20Test%20Automation%20%C2%B7%20AI%20Agents&descAlignY=58&descSize=18" alt="Rythem Bangia" width="100%" />
-</p>
-
-<!-- Typing line -->
-<p align="center">
-  <a href="https://github.com/Rythem-Bangia">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=3FB950&center=true&vCenter=true&width=620&lines=I+break+software+so+users+don't+have+to;Python+%2B+Playwright+test+automation;Building+AI+agents+that+test%2C+watch+and+fix;Shipping+a+real+store+at+forshia.com" alt="Typing intro" />
-  </a>
+  <img src="./assets/header.svg" alt="Rythem Bangia: SDET, test automation and AI agents" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/rythem-bangia/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://rythem-bangia.github.io"><img src="https://img.shields.io/badge/Portfolio-1438C4?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-  <a href="./resume/Rythem_Bangia_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-FF4433?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume (PDF)" /></a>
-  <a href="https://forshia.com"><img src="https://img.shields.io/badge/forshia.com-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="forshia.com" /></a>
-  <a href="mailto:rythembangia11@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/rythem-bangia/"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+  <a href="https://rythem-bangia.github.io"><img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=threedotjs&logoColor=FFFFFF" alt="Portfolio" /></a>
+  <a href="./resume/Rythem_Bangia_Resume.pdf"><img src="https://img.shields.io/badge/Resume-161B22?style=for-the-badge&logo=adobeacrobatreader&logoColor=FF4433" alt="Resume (PDF)" /></a>
+  <a href="https://forshia.com"><img src="https://img.shields.io/badge/forshia.com-161B22?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="forshia.com" /></a>
+  <a href="mailto:rythembangia11@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
 </p>
 
 ---

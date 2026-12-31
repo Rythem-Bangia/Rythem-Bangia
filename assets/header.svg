@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Rythem Bangia, SDET, test automation and AI agents">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b14"/>
+      <stop offset="0.55" stop-color="#0b1426"/>
+      <stop offset="1" stop-color="#101a33"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3fb950" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#3fb950" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#58a6ff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#58a6ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowC" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#bc8cff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#bc8cff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#c9f2d4"/>
+      <stop offset="1" stop-color="#a5d6ff"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000" stop-opacity="1"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gridFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="gridMask"><rect x="0" y="190" width="1200" height="110" fill="url(#gridFade)"/></mask>
+    <clipPath id="card"><rect width="1200" height="300" rx="22"/></clipPath>
+    <style>
+      .name { font: 800 64px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; letter-spacing: -1px; }
+      .tag  { font: 600 15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 4px; fill: #8b949e; }
+      .role { font: 600 24px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #3fb950; }
+      .prompt { font: 600 24px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #58a6ff; }
+      .drift1 { animation: d1 14s ease-in-out infinite alternate; }
+      .drift2 { animation: d2 18s ease-in-out infinite alternate; }
+      .drift3 { animation: d3 16s ease-in-out infinite alternate; }
+      @keyframes d1 { to { transform: translate(140px, 30px); } }
+      @keyframes d2 { to { transform: translate(-160px, -20px); } }
+      @keyframes d3 { to { transform: translate(80px, -40px); } }
+      .grid { animation: run 3s linear infinite; }
+      @keyframes run { from { transform: translateY(0); } to { transform: translateY(22px); } }
+      .intro { animation: up 0.9s ease-out 0.1s both; }
+      .intro2 { animation: up 0.9s ease-out 0.4s both; }
+      .intro3 { animation: up 0.9s ease-out 0.7s both; }
+      @keyframes up { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+      .r { opacity: 0; animation: cycle 12s infinite; }
+      .r1 { opacity: 1; animation-delay: 0s; } .r2 { animation-delay: 3s; } .r3 { animation-delay: 6s; } .r4 { animation-delay: 9s; }
+      @keyframes cycle {
+        0% { opacity: 0; transform: translateY(8px); }
+        4% { opacity: 1; transform: translateY(0); }
+        21% { opacity: 1; transform: translateY(0); }
+        25% { opacity: 0; transform: translateY(-8px); }
+        100% { opacity: 0; }
+      }
+      .cursor { animation: blink 1s steps(1) infinite; fill: #3fb950; }
+      @keyframes blink { 50% { opacity: 0; } }
+      .scan { animation: scan 6s ease-in-out infinite; }
+      @keyframes scan { 0% { transform: translateX(0); } 100% { transform: translateX(1900px); } }
+      @media (prefers-reduced-motion: reduce) {
+        .drift1, .drift2, .drift3, .grid, .scan, .cursor { animation: none; }
+        .r { animation: none; } .r1 { opacity: 1; }
+        .intro, .intro2, .intro3 { animation: none; opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+
+    <!-- drifting colour glows -->
+    <ellipse class="drift1" cx="230" cy="90" rx="320" ry="190" fill="url(#glowA)"/>
+    <ellipse class="drift2" cx="980" cy="110" rx="340" ry="200" fill="url(#glowB)"/>
+    <ellipse class="drift3" cx="640" cy="260" rx="300" ry="150" fill="url(#glowC)"/>
+
+    <!-- perspective grid floor -->
+    <g mask="url(#gridMask)" stroke="#58a6ff" stroke-opacity="0.35" stroke-width="1" fill="none">
+      <g class="grid">
+        <line x1="0" y1="168" x2="1200" y2="168"/>
+        <line x1="0" y1="190" x2="1200" y2="190"/>
+        <line x1="0" y1="212" x2="1200" y2="212"/>
+        <line x1="0" y1="234" x2="1200" y2="234"/>
+        <line x1="0" y1="256" x2="1200" y2="256"/>
+        <line x1="0" y1="278" x2="1200" y2="278"/>
+        <line x1="0" y1="300" x2="1200" y2="300"/>
+      </g>
+      <path d="M600 150 L-600 300 M600 150 L-300 300 M600 150 L0 300 M600 150 L200 300 M600 150 L400 300 M600 150 L600 300 M600 150 L800 300 M600 150 L1000 300 M600 150 L1200 300 M600 150 L1500 300 M600 150 L1800 300"/>
+    </g>
+
+    <!-- light sweep -->
+    <g transform="skewX(-20)"><rect class="scan" x="-400" y="0" width="160" height="300" fill="#ffffff" fill-opacity="0.04"/></g>
+
+    <!-- text -->
+    <text class="tag intro" x="600" y="70" text-anchor="middle">SDET · TEST AUTOMATION · AI AGENTS</text>
+    <text class="name intro2" x="600" y="140" text-anchor="middle" fill="url(#name)">Rythem Bangia</text>
+
+    <g class="intro3">
+      <text class="prompt" x="318" y="205">$</text>
+      <g transform="translate(348 205)">
+        <text class="role r r1">testing with Python + Playwright<tspan class="cursor">_</tspan></text>
+        <text class="role r r2">building AI agents that test and fix<tspan class="cursor">_</tspan></text>
+        <text class="role r r3">running a live store at forshia.com<tspan class="cursor">_</tspan></text>
+        <text class="role r r4">breaking software so users don't<tspan class="cursor">_</tspan></text>
+      </g>
+    </g>
+
+    <!-- frame -->
+    <rect x="0.5" y="0.5" width="1199" height="299" rx="22" fill="none" stroke="#30363d"/>
+  </g>
+</svg>
