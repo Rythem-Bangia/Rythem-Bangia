@@ -1,6 +1,6 @@
 <!-- Header: animated SVG hosted in this repo -->
 <p align="center">
-  <img src="./assets/header-desk.svg" alt="Rythem Bangia at a night desk: SDET, test automation and AI agents" width="100%" />
+  <img src="./assets/header-room.svg" alt="Rythem Bangia: 3D night-desk room with a neon name sign. SDET, test automation and AI agents" width="100%" />
 </p>
 
 <p align="center">
